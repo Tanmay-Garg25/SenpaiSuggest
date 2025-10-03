@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "anime_poster_1",
+      "description": "Poster for a fantasy adventure anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1735234600327-f31010a11cae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYW50YXN5JTIwYWR2ZW50dXJlfGVufDB8fHx8MTc1OTQ0NjgwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy adventure"
+    },
+    {
+      "id": "anime_poster_2",
+      "description": "Poster for a sci-fi mecha anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1625314897518-bb4fe6e95229?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzY2ktZmklMjByb2JvdHxlbnwwfHx8fDE3NTk0ODQzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi robot"
+    },
+    {
+      "id": "anime_poster_3",
+      "description": "Poster for a romance high school anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1698620625528-be04786c9081?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9tYW5jZSUyMHNjaG9vbHxlbnwwfHx8fDE3NTk0ODQzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "romance school"
+    },
+    {
+      "id": "anime_poster_4",
+      "description": "Poster for a slice of life comedy anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1689753859703-1e87474b2de9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb21lZHklMjBkYWlseXxlbnwwfHx8fDE3NTk0ODk0Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "comedy daily"
+    },
+    {
+      "id": "anime_poster_5",
+      "description": "Poster for an action-packed shonen anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1622420162051-b9b54acd0fa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhY3Rpb24lMjBmaWdodHxlbnwwfHx8fDE3NTk0ODk0Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "action fight"
+    },
+    {
+      "id": "anime_poster_6",
+      "description": "Poster for a dark fantasy horror anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1505635552518-3448ff116af3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkYXJrJTIwZmFudGFzeXxlbnwwfHx8fDE3NTk0MDY3MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark fantasy"
+    },
+    {
+      "id": "anime_poster_7",
+      "description": "Poster for a historical samurai anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1749214414063-982fad381819?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzYW11cmFpJTIwaGlzdG9yaWNhbHxlbnwwfHx8fDE3NTk0MDQ5Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "samurai historical"
+    },
+    {
+      "id": "anime_poster_8",
+      "description": "Poster for a sports anime about volleyball.",
+      "imageUrl": "https://images.unsplash.com/photo-1606758394720-9c0b5d0dbc6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjB2b2xsZXliYWxsfGVufDB8fHx8MTc1OTQ4NDMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports volleyball"
+    },
+    {
+      "id": "anime_poster_9",
+      "description": "Poster for a mystery detective anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1720273238003-079301a7e9b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxteXN0ZXJ5JTIwZGV0ZWN0aXZlfGVufDB8fHx8MTc1OTQwNjU2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mystery detective"
+    },
+    {
+      "id": "anime_poster_10",
+      "description": "Poster for a magical girl anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1637768163904-e20c6151cb89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFnaWNhbCUyMGdpcmx8ZW58MHx8fHwxNzU5NDIyMjUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magical girl"
+    },
+    {
+      "id": "anime_poster_11",
+      "description": "Poster for an isekai anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1565423699914-6061b34a92af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpc2VrYWklMjBhbm90aGVyfGVufDB8fHx8MTc1OTQ4OTQ2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "isekai another"
+    },
+    {
+      "id": "anime_poster_12",
+      "description": "Poster for a psychological thriller anime.",
+      "imageUrl": "https://images.unsplash.com/photo-1749935840713-e11b8933dd83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwc3ljaG9sb2dpY2FsJTIwdGhyaWxsZXJ8ZW58MHx8fHwxNzU5NDUyMjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "psychological thriller"
+    },
+    {
+      "id": "hero_image",
+      "description": "A vibrant hero image with an anime aesthetic.",
+      "imageUrl": "https://images.unsplash.com/photo-1750918619706-f6b77910fd3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbmltZSUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NTk0MDY3ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime landscape"
+    }
+  ]
 }

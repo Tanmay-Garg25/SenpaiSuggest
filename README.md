@@ -1,5 +1,5 @@
-# Firebase Studio
+# SenpaiSuggest
 
-This is a NextJS starter in Firebase Studio.
+An anime recommendation and tracking application built with Next.js and Firebase Studio.
 
-To get started, take a look at src/app/page.tsx.
+Discover new anime, get personalized recommendations, track your watchlist, and share your reviews with the community.
