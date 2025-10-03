@@ -3,12 +3,15 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { animeData } from '@/lib/placeholder-data';
 import AnimeCard from '@/components/AnimeCard';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { ArrowRight } from 'lucide-react';
 
 export default function Home() {
   const trendingAnime = [...animeData].sort((a, b) => b.trendingScore - a.trendingScore).slice(0, 6);
-  const heroImage = PlaceHolderImages.find(img => img.id === 'hero_image');
+  const heroImage = {
+      imageUrl: "https://images.unsplash.com/photo-1580920459139-68dcb30f70fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbmltZSUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NTk0MDY3ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      description: "A vibrant hero image with an anime aesthetic.",
+      imageHint: "anime landscape"
+  };
 
   return (
     <div className="space-y-16 pb-16">
@@ -66,3 +69,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
