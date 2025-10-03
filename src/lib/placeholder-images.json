@@ -2,80 +2,80 @@
   "placeholderImages": [
     {
       "id": "anime_poster_1",
-      "description": "Poster for a fantasy adventure anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1735234600327-f31010a11cae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYW50YXN5JTIwYWR2ZW50dXJlfGVufDB8fHx8MTc1OTQ0NjgwOHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "fantasy adventure"
+      "description": "Poster for Jujutsu Kaisen",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BNGY4MTg3NzgtMmFkMS00ZGNhLTk3ZTAtNTMwODU3MDUwNTQ1XkEyXkFqcGdeQXVyMTEzMTI1Mjk3._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "action supernatural"
     },
     {
       "id": "anime_poster_2",
-      "description": "Poster for a sci-fi mecha anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1625314897518-bb4fe6e95229?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzY2ktZmklMjByb2JvdHxlbnwwfHx8fDE3NTk0ODQzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sci-fi robot"
+      "description": "Poster for Frieren: Beyond Journey's End",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BMjA1ZGQxY2EtODlkYy00ZDE0LTk4ODEtZDJhNzQ5YmVkZjk4XkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "fantasy adventure"
     },
     {
       "id": "anime_poster_3",
-      "description": "Poster for a romance high school anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1698620625528-be04786c9081?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9tYW5jZSUyMHNjaG9vbHxlbnwwfHx8fDE3NTk0ODQzMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "romance school"
+      "description": "Poster for Oshi no Ko",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BY2NkZjEzMDYtYjU2Yy00YzY4LWI0MmItODYzM2YwN2NhZjRjXkEyXkFqcGdeQXVyMTI3MDBmMzI2._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "drama supernatural"
     },
     {
       "id": "anime_poster_4",
-      "description": "Poster for a slice of life comedy anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1689753859703-1e87474b2de9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb21lZHklMjBkYWlseXxlbnwwfHx8fDE3NTk0ODk0Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "comedy daily"
+      "description": "Poster for Attack on Titan",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BNDFmZjgyMTEtYTk5MC00NmY0LWJhZjktOWY2MzI5YjkzODNlXkEyXkFqcGdeQXVyMTI3MDBmMzI2._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "action dark"
     },
     {
       "id": "anime_poster_5",
-      "description": "Poster for an action-packed shonen anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1622420162051-b9b54acd0fa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhY3Rpb24lMjBmaWdodHxlbnwwfHx8fDE3NTk0ODk0Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "action fight"
+      "description": "Poster for Chainsaw Man",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BZjY5MDFhZTgtOGVhMi00NTg5LWFmY2EtYmQ2YjUzMDE0NjE5XkEyXkFqcGdeQXVyMTI3MDBmMzI2._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "action horror"
     },
     {
       "id": "anime_poster_6",
-      "description": "Poster for a dark fantasy horror anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1505635552518-3448ff116af3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkYXJrJTIwZmFudGFzeXxlbnwwfHx8fDE3NTk0MDY3MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dark fantasy"
+      "description": "Poster for Spy x Family",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BMDI5ZTVhMjUtZmY5Yy00ZDM2LWFkZjItY2I1ZjgyNDBlN2Y3XkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "comedy spy"
     },
     {
       "id": "anime_poster_7",
-      "description": "Poster for a historical samurai anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1749214414063-982fad381819?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzYW11cmFpJTIwaGlzdG9yaWNhbHxlbnwwfHx8fDE3NTk0MDQ5Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "samurai historical"
+      "description": "Poster for Demon Slayer: Kimetsu no Yaiba",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BZjlmYWUwYzYtMjA4Ni00MmEwLTg5PheQtYWVkZGUxMzc2M2E1XkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "action fantasy"
     },
     {
       "id": "anime_poster_8",
-      "description": "Poster for a sports anime about volleyball.",
-      "imageUrl": "https://images.unsplash.com/photo-1606758394720-9c0b5d0dbc6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjB2b2xsZXliYWxsfGVufDB8fHx8MTc1OTQ4NDMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sports volleyball"
+      "description": "Poster for Mushoku Tensei: Jobless Reincarnation",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BYjU0MGU4M2YtM2ZlMy00MGUzLTgwYjEtM2EyYjEyMWIwMGYwXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "isekai fantasy"
     },
     {
       "id": "anime_poster_9",
-      "description": "Poster for a mystery detective anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1720273238003-079301a7e9b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxteXN0ZXJ5JTIwZGV0ZWN0aXZlfGVufDB8fHx8MTc1OTQwNjU2OHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "mystery detective"
+      "description": "Poster for Vinland Saga",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BODNjNDE3ZTItMWI4Yy00ZGI3LThhYjUtYjE1ZDBjZTNiMDY0XkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "historical adventure"
     },
     {
       "id": "anime_poster_10",
-      "description": "Poster for a magical girl anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1637768163904-e20c6151cb89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFnaWNhbCUyMGdpcmx8ZW58MHx8fHwxNzU5NDIyMjUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "magical girl"
+      "description": "Poster for Bocchi the Rock!",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BNTM4YTVlZDItYmE3Yi00ODRhLTliM2YtMzkxMzA5MDIxMGFkXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "music comedy"
     },
     {
       "id": "anime_poster_11",
-      "description": "Poster for an isekai anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1565423699914-6061b34a92af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpc2VrYWklMjBhbm90aGVyfGVufDB8fHx8MTc1OTQ4OTQ2OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "isekai another"
+      "description": "Poster for Cyberpunk: Edgerunners",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BODE3ZmVhN2YtYTQwNS00N2MwLTg1Y2EtOTE2Y2ZkNzM0NjE2XkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "cyberpunk action"
     },
     {
       "id": "anime_poster_12",
-      "description": "Poster for a psychological thriller anime.",
-      "imageUrl": "https://images.unsplash.com/photo-1749935840713-e11b8933dd83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwc3ljaG9sb2dpY2FsJTIwdGhyaWxsZXJ8ZW58MHx8fHwxNzU5NDUyMjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "psychological thriller"
+      "description": "Poster for Solo Leveling",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BYmQ0ZTYxZTgtODAwZC00M2E4LTg5YjItMjE5Y2ZmMmY0ZGY1XkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+      "imageHint": "action fantasy"
     },
     {
       "id": "hero_image",
       "description": "A vibrant hero image with an anime aesthetic.",
-      "imageUrl": "https://images.unsplash.com/photo-1750918619706-f6b77910fd3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbmltZSUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NTk0MDY3ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579803815617-165b407a9f73?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "anime landscape"
     }
   ]
